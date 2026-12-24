@@ -1,0 +1,177 @@
+<!-- filepath: d:\Ml_proj\NutriScanHealth\templates\landing.html -->
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="landing-page">
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 hero-content">
+                    <h1>Support for Your Food Safety Journey</h1>
+                    <p>Discover safe food options based on your medications and health conditions. Make informed decisions about your nutrition.</p>
+                    <div class="d-flex gap-3">
+                        <a href="/app" class="btn btn-primary">Get Started</a>
+                        <a href="#how-it-works" class="btn btn-outline-primary">Learn More</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 mt-4 mt-lg-0">
+                    <div class="position-relative">
+                        <div class="decorative-shape shape-1"></div>
+                        <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352" alt="Healthy Food Options" class="img-fluid rounded-4">
+                        <div class="decorative-shape shape-2"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-5 mt-5" id="features">
+        <div class="container">
+            <h2 class="section-heading">Why Choose NutriScanHealth?</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card h-100">
+                        <div class="feature-icon">
+                            <i class="fas fa-pills"></i>
+                        </div>
+                        <h3>Medication Interactions</h3>
+                        <p class="text-muted">Identify food items that might interact with your medications and cause adverse effects.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card h-100">
+                        <div class="feature-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3>Health Condition Alerts</h3>
+                        <p class="text-muted">Get personalized warnings based on your medical conditions like diabetes, hypertension, or allergies.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card h-100">
+                        <div class="feature-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3>Nutritional Information</h3>
+                        <p class="text-muted">View comprehensive nutritional data for your food choices, including calories, macros, and more.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-5 mt-3 bg-light rounded-4" id="how-it-works">
+        <div class="container">
+            <h2 class="section-heading">How It Works</h2>
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1576671081837-49000212a370" alt="Prescription and Food Analysis" class="img-fluid rounded-4 shadow">
+                </div>
+                <div class="col-lg-6">
+                    <div class="ps-lg-4">
+                        <div class="d-flex mb-4">
+                            <div class="me-3">
+                                <div class="d-flex align-items-center justify-content-center rounded-circle bg-primary text-white" style="width: 40px; height: 40px;">1</div>
+                            </div>
+                            <div>
+                                <h3>Upload Your Prescription</h3>
+                                <p class="text-muted">Upload an image or PDF of your prescription securely. We'll analyze it to identify medications and health conditions.</p>
+                            </div>
+                        </div>
+                        <div class="d-flex mb-4">
+                            <div class="me-3">
+                                <div class="d-flex align-items-center justify-content-center rounded-circle bg-primary text-white" style="width: 40px; height: 40px;">2</div>
+                            </div>
+                            <div>
+                                <h3>Enter Food Items</h3>
+                                <p class="text-muted">Input the name of any food you're considering eating to check if it's safe for you.</p>
+                            </div>
+                        </div>
+                        <div class="d-flex mb-4">
+                            <div class="me-3">
+                                <div class="d-flex align-items-center justify-content-center rounded-circle bg-primary text-white" style="width: 40px; height: 40px;">3</div>
+                            </div>
+                            <div>
+                                <h3>Get Recommendations</h3>
+                                <p class="text-muted">Receive safety information, nutritional data, and health recommendations tailored to your needs.</p>
+                            </div>
+                        </div>
+                        <div class="mt-4">
+                            <a href="/app" class="btn btn-primary">Try It Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="py-5 mt-5">
+        <div class="container">
+            <h2 class="section-heading">Benefits of Using NutriScanHealth</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0">
+                        <div class="card-body">
+                            <div class="mb-3 text-primary">
+                                <i class="fas fa-shield-alt fa-2x"></i>
+                            </div>
+                            <h3 class="h5">Prevent Adverse Reactions</h3>
+                            <p class="text-muted">Avoid foods that could negatively interact with your medications or worsen health conditions.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0">
+                        <div class="card-body">
+                            <div class="mb-3 text-primary">
+                                <i class="fas fa-brain fa-2x"></i>
+                            </div>
+                            <h3 class="h5">Make Informed Choices</h3>
+                            <p class="text-muted">Access data-backed information to make better decisions about your diet.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0">
+                        <div class="card-body">
+                            <div class="mb-3 text-primary">
+                                <i class="fas fa-chart-line fa-2x"></i>
+                            </div>
+                            <h3 class="h5">Improve Health Outcomes</h3>
+                            <p class="text-muted">Support your medical treatment with compatible food choices.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0">
+                        <div class="card-body">
+                            <div class="mb-3 text-primary">
+                                <i class="fas fa-clock fa-2x"></i>
+                            </div>
+                            <h3 class="h5">Save Time</h3>
+                            <p class="text-muted">Quickly check food safety without extensive research or multiple doctor consultations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-5 my-5">
+        <div class="container">
+            <div class="rounded-4 bg-primary bg-opacity-10 p-5 text-center">
+                <h2 class="mb-4">Ready to Make Safer Food Choices?</h2>
+                <p class="lead mb-4 mx-auto" style="max-width: 600px;">Start using NutriScanHealth today to ensure your meals are compatible with your health needs.</p>
+                <a href="/app" class="btn btn-primary btn-lg px-5">
+                    Get Started Now
+                </a>
+            </div>
+        </div>
+    </section>
+</div>
+{% endblock %}
